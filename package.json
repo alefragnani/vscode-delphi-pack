@@ -31,6 +31,10 @@
     "type": "git",
     "url": "https://github.com/alefragnani/vscode-delphi-pack"
   },
+  "devDependencies": {
+    "@vscode/vsce": "4.1.1",
+    "ovsx": "1.5.0"
+  },
   "extensionPack": [
     "alefragnani.pascal",
     "alefragnani.numbered-bookmarks",
